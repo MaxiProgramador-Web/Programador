@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #0f172a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 3rem 0 1.5rem;
+    color: #38bdf8;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+    padding: 4rem 1.5rem;
+    text-align: center;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo-container {
+    margin-bottom: 1.5rem;
+}
+
+.logo-studio {
+    max-width: 175px;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.05em;
+    margin-bottom: 1rem;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.container-mascotas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+.info-adopcion {
+    background-color: #111827;
+    padding: 4rem 1.5rem;
+}
+
+.cuadro-blanco {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 3rem;
+    display: flex;
+    gap: 3rem;
+}
+
+.columna-info {
+    flex: 1;
+}
+
+.cuadro-blanco h3 {
+    color: #38bdf8;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #334155;
+    padding-bottom: 0.5rem;
+}
+
+.cuadro-blanco ul, .cuadro-blanco ol {
+    padding-left: 1.2rem;
+}
+
+.cuadro-blanco li {
+    color: #cbd5e1;
+    margin-bottom: 0.75rem;
+}
+
+.tabla-seccion {
+    max-width: 800px;
+    margin: 0 auto 4rem;
+    padding: 0 1.5rem;
+}
+
+.tabla-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.tabla-mascotas {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    text-align: left;
+}
+
+.tabla-mascotas th {
+    background-color: #0f172a;
+    color: #38bdf8;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    border-bottom: 2px solid #334155;
+}
+
+.tabla-mascotas td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+}
+
+.tabla-mascotas tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.planes {
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+    padding: 0 1.5rem;
+}
+
+.contenedor-planes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.plan {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.plan:nth-child(2) {
+    border-color: #38bdf8;
+    position: relative;
+    transform: scale(1.03);
+}
+
+.plan h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.plan ul {
+    list-style: none;
+}
+
+.plan li {
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.aclaracion {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+.contacto-seccion {
+    max-width: 600px;
+    margin: 0 auto 5rem;
+    padding: 0 1.5rem;
+}
+
+.formulario {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario label {
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.formulario input, .formulario select {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    color: #ffffff;
+    font-family: inherit;
+    margin-bottom: 1.5rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.formulario input:focus, .formulario select:focus {
+    border-color: #38bdf8;
+}
+
+.formulario button {
+    background: #0284c7;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.formulario button:hover {
+    background: #0369a1;
+}
+
+.pie-pagina {
+    background-color: #0f172a;
+    border-top: 1px solid #1e293b;
+    padding: 2rem 1.5rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pie-pagina p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 1rem;
+}
+
+.redes-sociales img {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.6rem;
+        margin: 2.5rem 0 1rem;
+    }
+
+    .hero-section {
+        padding: 3rem 1rem;
+    }
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .container-mascotas {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .cuadro-blanco {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 1.5rem;
+    }
+
+    .contenedor-planes {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .plan:nth-child(2) {
+        transform: scale(1);
+    }
+
+    .formulario {
+        padding: 1.5rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+}
